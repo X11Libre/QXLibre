@@ -9,6 +9,8 @@ support in Qt, and it keeps working if Qt removes that support. These notes list
   up: they find QXLibre by themselves.
 - QXLibre installs alongside your existing Qt without replacing any of its files, so you can try it one application at
   a time. If it's missing or doesn't match your Qt, applications go back to Qt's own X11 support.
+- QXLibre builds against any patch release of its branch's Qt version, such as the Qt 6.11.2 FreeBSD ships, not only
+  the one its sources come from.
 - Applications don't need any changes, because QXLibre tells them they're running on Qt's usual X11 platform.
 - Applications now run inside XLibre's Xnamespace containers, where they crash at startup with Qt's own X11 support.
   Windows, see-through windows and Qt Quick all work, and the clipboard is shared within a container and kept private
