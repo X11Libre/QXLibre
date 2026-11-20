@@ -17,7 +17,7 @@ add_executable(qxlibre_timer_window timer_window.cpp)
 target_link_libraries(qxlibre_timer_window PRIVATE Qt::Gui)
 
 # Logs each animation tick and frame of a Qt Quick scene, and can change the animation timer.
-find_package(Qt6 ${PROJECT_VERSION} QUIET CONFIG OPTIONAL_COMPONENTS CorePrivate)
+find_package(Qt6 ${QXLIBRE_QT_VERSION} QUIET CONFIG OPTIONAL_COMPONENTS CorePrivate)
 if(TARGET Qt::Quick AND TARGET Qt::CorePrivate)
     add_executable(qxlibre_animation_probe animation_probe.cpp)
     target_link_libraries(qxlibre_animation_probe PRIVATE Qt::CorePrivate Qt::Gui Qt::Qml Qt::Quick)
