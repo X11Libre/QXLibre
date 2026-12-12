@@ -112,6 +112,10 @@ static Bool allowHost(char *host) { (void)host; return True; }
 
 int main(int argc, char **argv)
 {
+    if (argc < 2) {
+        fprintf(stderr, "usage: smsrv ADDRESS_FILE\n");
+        return 1;
+    }
     setvbuf(stdout, NULL, _IOLBF, 0);
     char error[256] = "";
     int count = 0;
