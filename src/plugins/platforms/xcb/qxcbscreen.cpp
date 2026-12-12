@@ -529,7 +529,7 @@ void QXcbScreen::updateColorSpaceAndEdid()
                                            false, screen()->root,
                                            connection()->atom(QXcbAtom::Atom_ICC_PROFILE),
                                            XCB_ATOM_CARDINAL, 0, 8192);
-        if (reply->format == 8 && reply->type == XCB_ATOM_CARDINAL) {
+        if (reply && reply->format == 8 && reply->type == XCB_ATOM_CARDINAL) {
             QByteArray data(reinterpret_cast<const char *>(xcb_get_property_value(reply.get())), reply->value_len);
             m_colorSpace = QColorSpace::fromIccProfile(data);
         }
