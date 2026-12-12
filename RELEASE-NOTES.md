@@ -34,7 +34,7 @@ support in Qt, and it keeps working if Qt removes that support. These notes list
   turn this off with `QT_XLIBRE_NO_VBLANK_UPDATES=1`.
 
   | Animated window, before to after | Desktop effects on | Desktop effects off |
-  |---|---|---|
+  | --- | --- | --- |
   | Updates per second | 170 to 60 (-65%) | 165 to 60 (-64%) |
   | Application's processor use, % of one core | 6.9 to 2.9 (-57%) | 6.3 to 2.9 (-55%) |
   | X server's processor use, % of one core | 15.4 to 7.8 (-50%) | 12.4 to 5.7 (-56%) |
@@ -47,7 +47,7 @@ support in Qt, and it keeps working if Qt removes that support. These notes list
   to, you can turn this off with `QT_XLIBRE_NO_SHM_COMPLETION=1`.
 
   | Time per update in ms, before to after | Desktop effects on | Desktop effects off |
-  |---|---|---|
+  | --- | --- | --- |
   | Small update, such as a blinking text cursor | 0.90 to 0.67 (-25%) | 0.67 to 0.42 (-39%) |
   | Slowest 1% of small updates | 1.27 to 0.79 (-34%) | 0.75 to 0.48 (-36%) |
   | Repainting a window, as most applications do | 1.87 to 1.65 (-13%) | 1.65 to 1.33 (-18%) |
@@ -64,7 +64,7 @@ support in Qt, and it keeps working if Qt removes that support. These notes list
   If you need to, you can turn this off with `QT_XLIBRE_NO_VBLANK_ANIMATIONS=1`.
 
   | Animated QML window, before to after | Desktop effects on | Desktop effects off |
-  |---|---|---|
+  | --- | --- | --- |
   | Drawn by the graphics card: updates per second | 60 to 60 | 60 to 60 |
   | Application's processor use, % of one core | 3.6 to 3.6 (+1%) | 3.5 to 3.5 (0%) |
   | X server's processor use, % of one core | 5.0 to 4.8 (-2%) | 2.7 to 2.7 (0%) |
